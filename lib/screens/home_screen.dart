@@ -9,6 +9,7 @@ import 'package:telebirrbybr7/widgets/grid_content.dart';
 import 'package:telebirrbybr7/widgets/notification_area.dart';
 import 'package:telebirrbybr7/widgets/transaction%20detail.dart';
 import 'package:telebirrbybr7/widgets/user_introduction.dart';
+import 'package:telebirrbybr7/screens/lib/screens/send_money_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -191,7 +192,11 @@ class _HomeScreenState extends State<HomeScreen> {
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(10.0),
             ),
-            onPressed: () {},
+            onPressed: () {
+  Navigator.of(context).push(
+    MaterialPageRoute(builder: (_) => const SendMoneyScreen()),
+  );
+},
             color: const Color.fromRGBO(2, 135, 208, 1),
             textColor: Colors.white,
             child: const Padding(
